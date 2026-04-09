@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7f6;
+}
+
+.container {
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: white;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* BOTONES */
+.btn {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.primary {
+  background: #2e7d32;
+  color: white;
+}
+
+.outline {
+  background: transparent;
+  border: 2px solid #2e7d32;
+  color: #2e7d32;
+}
+
+.big {
+  padding: 14px 24px;
+  font-size: 16px;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(
+      rgba(255,255,255,0.8),
+      rgba(255,255,255,0.8)
+    ),
+    url("https://images.unsplash.com/photo-1571902943202-507ec2618e8f");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h2 {
+  font-size: 42px;
+  color: #1b5e20;
+}
+
+.hero p {
+  margin: 20px 0;
+  color: #555;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 50px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
